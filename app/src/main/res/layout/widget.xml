@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/bg"
+    android:paddingStart="16dp" android:paddingEnd="14dp" android:paddingTop="12dp" android:paddingBottom="10dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="34dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/week" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textStyle="bold" android:textColor="#FFF2F5EC" android:text="Semana 1" />
+        <ImageView android:id="@+id/trophy" android:layout_width="18dp" android:layout_height="18dp"
+            android:layout_marginStart="8dp" android:src="@drawable/ic_trophy" />
+        <TextView android:id="@+id/earned" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="4dp" android:textSize="14sp" android:textColor="#B3F2F5EC" android:text="0" />
+        <TextView android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <LinearLayout android:id="@+id/check" android:layout_width="wrap_content" android:layout_height="32dp"
+            android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/pill"
+            android:paddingStart="12dp" android:paddingEnd="14dp">
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_chat" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp"
+                android:textSize="14sp" android:textStyle="bold" android:textColor="#FFF2F5EC" android:text="Check" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="horizontal">
+            <TextView android:id="@+id/letter_0" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_1" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_2" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_3" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_4" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_5" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+            <TextView android:id="@+id/letter_6" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center" android:textSize="12sp" android:textColor="#8CF2F5EC" android:text="L" />
+        </LinearLayout>
+        <TextView android:layout_width="80dp" android:layout_height="1dp" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:id="@+id/food_0" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_1" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_2" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_3" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_4" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_5" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+            <ImageView android:id="@+id/food_6" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_carrot" />
+        </LinearLayout>
+        <TextView android:id="@+id/food_count" android:layout_width="38dp" android:layout_height="wrap_content"
+            android:gravity="end" android:textSize="14sp" android:textColor="#B3F2F5EC" android:text="0/0" />
+        <FrameLayout android:id="@+id/food_btn" android:layout_width="34dp" android:layout_height="34dp"
+            android:layout_marginStart="8dp" android:background="@drawable/btn_food">
+            <ImageView android:id="@+id/food_btn_icon" android:layout_width="18dp" android:layout_height="18dp"
+                android:layout_gravity="center" android:src="@drawable/ic_check" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:id="@+id/train_0" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_1" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_2" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_3" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_4" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_5" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+            <ImageView android:id="@+id/train_6" android:layout_width="0dp" android:layout_height="22dp"
+                android:layout_weight="1" android:scaleType="fitCenter" android:src="@drawable/ic_barbell" />
+        </LinearLayout>
+        <TextView android:id="@+id/train_count" android:layout_width="38dp" android:layout_height="wrap_content"
+            android:gravity="end" android:textSize="14sp" android:textColor="#B3F2F5EC" android:text="0/0" />
+        <FrameLayout android:id="@+id/train_btn" android:layout_width="34dp" android:layout_height="34dp"
+            android:layout_marginStart="8dp" android:background="@drawable/btn_train">
+            <ImageView android:id="@+id/train_btn_icon" android:layout_width="18dp" android:layout_height="18dp"
+                android:layout_gravity="center" android:src="@drawable/ic_check" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>
